@@ -1,0 +1,149 @@
+{
+  "profile": {
+    "fullName": "R Raja Lakshmi",
+    "shortName": "Raja Lakshmi",
+    "department": "Computer Science and Engineering (CSE)",
+    "college": "Ramco Institute of Technology",
+    "currentYear": "Second Year",
+    "degree": "B.E. Computer Science and Engineering",
+    "facultyName": "Mrs. Manjula S",
+    "email": "raji312007@gmail.com",
+    "heroHeading": "Hi, I'm Raja Lakshmi",
+    "heroSubtitle": "Computer Science Undergraduate | Aspiring Software Developer | AI & Technology Enthusiast",
+    "heroTagline": "Building ideas into meaningful technology.",
+    "avatarImage": "",
+    "aboutParagraphs": [
+      "I'm a B.E. Computer Science and Engineering student at Ramco Institute of Technology, passionate about building innovative and practical technology solutions.",
+      "I'm currently exploring Full Stack Development, Artificial Intelligence, Machine Learning, and Cloud Technologies. I enjoy learning new technologies and turning ideas into real-world projects.",
+      "I have worked on projects involving Flutter app development, AI/ML, computer vision, and cloud-based solutions, including LifeLink AI and SafeCity AI.",
+      "I'm continuously learning, building, and improving my development skills, with the goal of creating technology that can make a meaningful impact."
+    ],
+    "contactHeading": "Let's Build Something Meaningful Together.",
+    "contactText": "I'm always interested in learning, collaborating, participating in innovative projects, and exploring new opportunities in technology."
+  },
+
+  "education": {
+    "degree": "Bachelor of Engineering (B.E.)",
+    "department": "Computer Science and Engineering",
+    "institution": "Ramco Institute of Technology",
+    "currentYear": "Second Year",
+    "facultyName": "Mrs. Manjula S"
+  },
+
+  "skills": [
+    { "category": "Programming Languages", "icon": "Code2", "items": ["C", "C++", "Java", "Python"] },
+    { "category": "AI & Data", "icon": "BrainCircuit", "items": ["Artificial Intelligence", "Machine Learning", "Computer Vision"] },
+    { "category": "Development", "icon": "Layers", "items": ["Flutter App Development", "Full Stack Development", "Java Swing"] },
+    { "category": "Cloud & Fundamentals", "icon": "Cloud", "items": ["Cloud Computing", "Data Structures and Algorithms"] }
+  ],
+
+  "experience": [
+    {
+      "role": "Cloud Computing Internship",
+      "organization": "Gyann Innovation Lab",
+      "location": "Indian Institute of Information Technology, Kottayam (IIIT Kottayam)",
+      "collaboration": "IEEE SPS Kerala Chapter",
+      "description": "Completed an internship focused on Cloud Computing, gaining exposure to cloud technologies and their practical applications.",
+      "status": "Completed"
+    }
+  ],
+
+  "hackathons": [
+    { "name": "HACKASTRA 2026", "organizer": "Ramco Institute of Technology", "format": "24-hour hackathon, offline", "status": "Participated" },
+    { "name": "SPARKATHON", "organizer": "Coimbatore Institute of Technology (CIT), Coimbatore", "format": "Hackathon", "status": "Participated" },
+    { "name": "TAMIZHAN SKILLS IDEATHON 2026", "organizer": null, "format": "Ideathon", "status": "Participated" },
+    { "name": "ZYRORA", "organizer": null, "format": "24-hour National Level Inter-College Hackathon", "status": "Participated" },
+    { "name": "WE CODERS INKLOOM", "organizer": null, "format": "30-hour online hackathon", "status": "Participated" }
+  ],
+
+  "achievements": [
+    {
+      "title": "Poster Presentation: Second Prize",
+      "institution": "PSR Engineering College",
+      "event": "Poster Presentation",
+      "topic": "Brain-Computer Interface (BCI)",
+      "result": "Second Prize"
+    }
+  ],
+
+  "majorProjects": [
+    {
+      "title": "AI Sign Language Predictor",
+      "subtitle": null,
+      "description": "An AI-powered sign language recognition project designed to recognize hand gestures and alphabet signs with high accuracy.",
+      "features": ["Hand gesture recognition", "Alphabet recognition", "AI-based prediction", "Computer vision application"],
+      "tags": ["AI", "Computer Vision"],
+      "image": "",
+      "github": null,
+      "highlighted": false
+    },
+    {
+      "title": "LifeLink AI",
+      "subtitle": "Offline Emergency Assistance Application",
+      "description": "An emergency assistance application designed to help people connect and communicate during situations where internet connectivity is unavailable.",
+      "features": ["Emergency assistance", "Communication during network failures", "Offline-oriented emergency support"],
+      "tags": ["Flutter", "AI"],
+      "image": "",
+      "github": null,
+      "highlighted": true
+    },
+    {
+      "title": "FreightOpt AI",
+      "subtitle": "Intelligent Maritime Freight Optimization Platform",
+      "description": "An AI-powered freight optimization project designed to make cargo transportation smarter.",
+      "features": ["Cargo transportation", "Freight optimization", "Intelligent decision support"],
+      "tags": ["AI"],
+      "image": "",
+      "github": null,
+      "highlighted": false
+    },
+    {
+      "title": "SafeCity AI",
+      "subtitle": null,
+      "description": "",
+      "features": [],
+      "tags": [],
+      "image": "",
+      "github": "https://github.com/raji312007/safecity-ai",
+      "highlighted": false
+    }
+  ],
+
+  "miniProjects": [
+    {
+      "title": "Hospital Management System Using Data Structures",
+      "description": "A hospital management mini project developed using data structure concepts to organize and manage hospital-related operations.",
+      "concepts": ["Dijkstra's Algorithm", "Heap Sort", "Priority Queue"],
+      "technologies": []
+    },
+    {
+      "title": "Smart Hospital Management System",
+      "description": "A Java-based hospital management application with a graphical user interface developed using Java Swing and backend functionality implemented in Java.",
+      "concepts": [],
+      "technologies": ["Java Backend", "Java Swing UI"]
+    },
+    {
+      "title": "Stress Level Predictor",
+      "description": "A Python-based mini project designed to predict stress levels.",
+      "concepts": [],
+      "technologies": ["Python"]
+    }
+  ],
+
+  "services": [
+    { "title": "Programming and Problem Solving" },
+    { "title": "Artificial Intelligence and Machine Learning" },
+    { "title": "Computer Vision" },
+    { "title": "Frontend and Full Stack Development" },
+    { "title": "Cloud Technologies" },
+    { "title": "Application Development" }
+  ],
+
+  "testimonials": [],
+
+  "socialLinks": {
+    "linkedin": "https://www.linkedin.com/in/raja-lakshmi-b21671393",
+    "github": "https://github.com/raji312007/safecity-ai",
+    "email": "raji312007@gmail.com"
+  }
+}

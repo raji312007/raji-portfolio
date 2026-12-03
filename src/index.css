@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  background: #0C0C0C;
+  color: #E5E7EB;
+  font-family: 'Kanit', ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Better section spacing */
+section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+/* Main headings */
+h1 {
+  letter-spacing: -1.5px;
+}
+
+h2 {
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 600;
+}
+
+/* Paragraph readability */
+p {
+  line-height: 1.8;
+}
+
+/* Cards */
+.card {
+  border-radius: 22px;
+  padding: 28px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(96, 165, 250, 0.4);
+}
+
+/* Skill and tag chips */
+.chip {
+  font-size: 14px;
+  padding: 7px 15px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0C0C0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #55516f;
+  border-radius: 10px;
+}
+
+/* Gradient headings */
+@layer components {
+  .chrome-text {
+    background-image: linear-gradient(180deg, #DCE7F0 0%, #8FB9D5 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .accent-text {
+    background-image: linear-gradient(90deg, #8B5CF6 0%, #D946EF 50%, #F97316 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .card {
+    @apply border border-line bg-card;
+  }
+
+  .chip {
+    @apply rounded-full border border-line bg-white/5 text-slate-300;
+  }
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes blob {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -20px) scale(1.15); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-blob {
+  animation: blob 12s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+
+  section {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
